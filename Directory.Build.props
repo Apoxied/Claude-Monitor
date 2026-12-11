@@ -1,0 +1,9 @@
+<Project>
+  <!-- Keeps every intermediate file under build\, outside the source tree. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)build\obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <!-- The version people see, and the build number that tells one release from the next: tools\publish.ps1 raises the build by one each time. -->
+    <MonitorVersion>1.2</MonitorVersion>
+    <MonitorBuild>3</MonitorBuild>
+  </PropertyGroup>
+</Project>

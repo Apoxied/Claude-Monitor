@@ -1,0 +1,9 @@
+bin/
+obj/
+build/
+dist/
+data/
+*.user
+.vs/
+.privacy-patterns
+CLAUDE.md

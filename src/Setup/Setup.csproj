@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ClaudeMonitorSetup</AssemblyName>
+    <RootNamespace>ClaudeMonitor</RootNamespace>
+    <ApplicationIcon>..\..\build\app.ico</ApplicationIcon>
+    <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
+    <AssemblyTitle>Claude Monitor Setup</AssemblyTitle>
+    <Product>Claude Monitor</Product>
+    <Company>Apoxied</Company>
+    <Authors>Apoxied</Authors>
+    <Description>Installs Claude Monitor. https://github.com/Apoxied/Claude-Monitor</Description>
+    <Copyright>Copyright (c) 2026 Apoxied</Copyright>
+    <Version>$(MonitorVersion).$(MonitorBuild)</Version>
+    <FileVersion>$(MonitorVersion).$(MonitorBuild).0</FileVersion>
+    <InformationalVersion>$(MonitorVersion)</InformationalVersion>
+    <RepositoryUrl>https://github.com/Apoxied/Claude-Monitor</RepositoryUrl>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=src</PathMap>
+    <Prefer32Bit>false</Prefer32Bit>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\..\build\setup\</OutputPath>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\*.cs" />
+    <EmbeddedResource Include="..\..\build\app\ClaudeMonitor.exe" LogicalName="payload" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+</Project>
