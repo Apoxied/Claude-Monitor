@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ClaudeMonitor</AssemblyName>
+    <RootNamespace>ClaudeMonitor</RootNamespace>
+    <ApplicationIcon>..\..\build\app.ico</ApplicationIcon>
+    <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
+    <AssemblyTitle>Claude Monitor</AssemblyTitle>
+    <Product>Claude Monitor</Product>
+    <Company>Apoxied</Company>
+    <Authors>Apoxied</Authors>
+    <Description>Keeps Claude running, reports why it closed, and tunes its settings. https://github.com/Apoxied/Claude-Monitor</Description>
+    <Copyright>Copyright (c) 2026 Apoxied</Copyright>
+    <Version>$(MonitorVersion).$(MonitorBuild)</Version>
+    <FileVersion>$(MonitorVersion).$(MonitorBuild).0</FileVersion>
+    <InformationalVersion>$(MonitorVersion)</InformationalVersion>
+    <RepositoryUrl>https://github.com/Apoxied/Claude-Monitor</RepositoryUrl>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=src</PathMap>
+    <Prefer32Bit>false</Prefer32Bit>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\..\build\app\</OutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\*.cs" />
+    <EmbeddedResource Include="catalog.json" LogicalName="catalog.json" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+</Project>
